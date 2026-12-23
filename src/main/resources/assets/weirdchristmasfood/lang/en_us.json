@@ -1,0 +1,13 @@
+{
+  "itemGroup.weirdchristmasfood": "Example Mod Tab",
+  "block.weirdchristmasfood.example_block": "Example Block",
+  "item.weirdchristmasfood.example_item": "Example Item",
+
+  "weirdchristmasfood.configuration.title": "Weird Christmas Food Configs",
+  "weirdchristmasfood.configuration.section.weirdchristmasfood.common.toml": "Weird Christmas Food Configs",
+  "weirdchristmasfood.configuration.section.weirdchristmasfood.common.toml.title": "Weird Christmas Food Configs",
+  "weirdchristmasfood.configuration.items": "Item List",
+  "weirdchristmasfood.configuration.logDirtBlock": "Log Dirt Block",
+  "weirdchristmasfood.configuration.magicNumberIntroduction": "Magic Number Text",
+  "weirdchristmasfood.configuration.magicNumber": "Magic Number"
+}
